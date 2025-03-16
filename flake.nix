@@ -26,7 +26,6 @@
           name = name;
           buildInputs = with pkgs; [
             bun
-            # pnpm
             # nodejs_22
           ];
         };

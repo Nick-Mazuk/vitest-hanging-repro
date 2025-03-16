@@ -7,10 +7,6 @@
         "test": "vitest run"
     },
     "devDependencies": {
-        "@types/bun": "latest",
         "vitest": "3.0.8"
-    },
-    "peerDependencies": {
-        "typescript": "^5"
     }
 }
